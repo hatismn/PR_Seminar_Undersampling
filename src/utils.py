@@ -156,7 +156,7 @@ def get_benchmark_models():
 
 
 # ==========================================
-# 4. HÀM VẼ ĐỒ THỊ DÙNG CHUNG (TV2, TV3, LEADER aka Huydepchai dùng)
+# 4. HÀM VẼ ĐỒ THỊ DÙNG CHUNG
 # ==========================================
 def plot_resampled_comparison(X_orig, y_orig, X_res, y_res, method_name):
     """
@@ -224,7 +224,7 @@ def plot_pr_curve(clf, X_test, y_test, name, ax=None):
 
 
 # ==========================================
-# 5. HÀM ĐO ĐẠC THỰC NGHIỆM (TV4 & LEADER aka Huydepchai dùng)
+# 5. HÀM ĐO ĐẠC THỰC NGHIỆM
 # ==========================================
 def evaluate_sampler_and_model(
     sampler, clf, X_train, y_train, X_test, y_test,
